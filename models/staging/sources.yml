@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: raw       # this is the source name you'll use in source()
+    schema: raw     # your raw schema in Postgres
+    tables:
+      - name: online_retail   # your raw table name
